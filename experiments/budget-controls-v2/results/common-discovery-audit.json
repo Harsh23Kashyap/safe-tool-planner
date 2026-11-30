@@ -1,0 +1,8 @@
+{
+  "kind": "posthoc descriptive common-discovery audit, not a registered endpoint",
+  "common_cases": 188,
+  "conditioned_mean_log_regret": 0.33901296494135524,
+  "goal_mean_log_regret": 2.646242271398705,
+  "difference_conditioned_minus_goal": -2.3072293064573497,
+  "no_population_utility_claim": true
+}

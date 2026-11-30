@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "records_exact_excluding_timing": 2304,
+  "other_files_byte_identical": 2,
+  "first_outputs_unchanged": 3,
+  "timing_equality_claimed": false,
+  "output_redirection": "Only HERE is redirected to a temporary output/cohort directory; ROOT, frozen collector and algorithms are unchanged."
+}

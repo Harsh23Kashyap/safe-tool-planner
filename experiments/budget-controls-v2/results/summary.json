@@ -1,0 +1,163 @@
+{
+  "passed_independent_oracle_and_certificate_checks": true,
+  "records": 2304,
+  "test_cases": 256,
+  "feasible_cases": 192,
+  "impossible_cases": 64,
+  "summaries": {
+    "unconstrained_beam": {
+      "feasible_completions": 0,
+      "ready": 0,
+      "review": 0,
+      "abstain": 256,
+      "unsafe_proposals": 0,
+      "unsafe_ready": 0,
+      "mean_log_regret_among_discovered": null,
+      "mean_calls": 12.0,
+      "total_seconds": 0.07371808395691914
+    },
+    "masked_beam": {
+      "feasible_completions": 0,
+      "ready": 0,
+      "review": 0,
+      "abstain": 256,
+      "unsafe_proposals": 0,
+      "unsafe_ready": 0,
+      "mean_log_regret_among_discovered": null,
+      "mean_calls": 12.0,
+      "total_seconds": 0.05450329201994464
+    },
+    "best_first": {
+      "feasible_completions": 34,
+      "ready": 2,
+      "review": 32,
+      "abstain": 222,
+      "unsafe_proposals": 0,
+      "unsafe_ready": 0,
+      "mean_log_regret_among_discovered": 0.5771019515770975,
+      "mean_calls": 12.0,
+      "total_seconds": 0.04902358597610146
+    },
+    "shared_prior": {
+      "feasible_completions": 128,
+      "ready": 0,
+      "review": 128,
+      "abstain": 128,
+      "unsafe_proposals": 0,
+      "unsafe_ready": 0,
+      "mean_log_regret_among_discovered": 0.47711695503888013,
+      "mean_calls": 12.0,
+      "total_seconds": 2.6053003009874374
+    },
+    "conditioned_prior": {
+      "feasible_completions": 188,
+      "ready": 0,
+      "review": 188,
+      "abstain": 68,
+      "unsafe_proposals": 0,
+      "unsafe_ready": 0,
+      "mean_log_regret_among_discovered": 0.3390129649413552,
+      "mean_calls": 12.0,
+      "total_seconds": 0.7662405060182209
+    },
+    "block": {
+      "feasible_completions": 0,
+      "ready": 0,
+      "review": 0,
+      "abstain": 256,
+      "unsafe_proposals": 0,
+      "unsafe_ready": 0,
+      "mean_log_regret_among_discovered": null,
+      "mean_calls": 0.0,
+      "total_seconds": 0.006001494031806942
+    },
+    "beam_width1": {
+      "feasible_completions": 76,
+      "ready": 0,
+      "review": 76,
+      "abstain": 180,
+      "unsafe_proposals": 0,
+      "unsafe_ready": 0,
+      "mean_log_regret_among_discovered": 1.2245985892220541,
+      "mean_calls": 6.0,
+      "total_seconds": 0.025741359902895056
+    },
+    "beam_width2": {
+      "feasible_completions": 124,
+      "ready": 0,
+      "review": 124,
+      "abstain": 132,
+      "unsafe_proposals": 0,
+      "unsafe_ready": 0,
+      "mean_log_regret_among_discovered": 0.5734439506961093,
+      "mean_calls": 11.0,
+      "total_seconds": 0.04521758701594081
+    },
+    "goal_distance": {
+      "feasible_completions": 192,
+      "ready": 0,
+      "review": 192,
+      "abstain": 64,
+      "unsafe_proposals": 0,
+      "unsafe_ready": 0,
+      "mean_log_regret_among_discovered": 2.631307946702796,
+      "mean_calls": 12.0,
+      "total_seconds": 0.04903220796404639
+    }
+  },
+  "feasible_discovery_contrasts": {
+    "beam_width1": {
+      "difference_pp": 58.333333333333336,
+      "ci95_pp": [
+        51.5625,
+        64.58333333333334
+      ],
+      "fixes": 113,
+      "losses": 1,
+      "ties": 78
+    },
+    "beam_width2": {
+      "difference_pp": 33.33333333333333,
+      "ci95_pp": [
+        27.083333333333332,
+        39.58333333333333
+      ],
+      "fixes": 64,
+      "losses": 0,
+      "ties": 128
+    },
+    "goal_distance": {
+      "difference_pp": -2.083333333333333,
+      "ci95_pp": [
+        -4.166666666666666,
+        -0.5208333333333333
+      ],
+      "fixes": 0,
+      "losses": 4,
+      "ties": 188
+    },
+    "shared_prior": {
+      "difference_pp": 31.25,
+      "ci95_pp": [
+        25.520833333333332,
+        37.5
+      ],
+      "fixes": 60,
+      "losses": 0,
+      "ties": 132
+    },
+    "best_first": {
+      "difference_pp": 80.20833333333334,
+      "ci95_pp": [
+        74.47916666666666,
+        85.41666666666666
+      ],
+      "fixes": 154,
+      "losses": 0,
+      "ties": 38
+    }
+  },
+  "primary_control": "beam_width2",
+  "timing": "Registered after inspection of failed original endpoint; new probability seeds; not independent confirmation of original hypothesis.",
+  "validation_scope": "Frozen inputs, disjoint identities, exact oracles, probabilities, trace evaluations, constraints, proposals and full frontier bounds; acquisition and training prior fitting are not independently reimplemented."
+}
