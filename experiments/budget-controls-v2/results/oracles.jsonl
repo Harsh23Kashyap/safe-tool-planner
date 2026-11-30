@@ -1,0 +1,256 @@
+{"case_id": "control-holdout-0-00", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-0-01", "probability": 0.0010805643536047568, "plan": [3, 0, 1, 3, 2, 3]}
+{"case_id": "control-holdout-0-02", "probability": 0.006281270071072334, "plan": [3, 0, 0, 1, 1, 2]}
+{"case_id": "control-holdout-0-03", "probability": 0.0007516985162778209, "plan": [0, 3, 0, 1, 2, 3]}
+{"case_id": "control-holdout-0-04", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-0-05", "probability": 0.005843639268097467, "plan": [0, 3, 3, 0, 1, 2]}
+{"case_id": "control-holdout-0-06", "probability": 0.007071210341047479, "plan": [3, 3, 0, 1, 3, 2]}
+{"case_id": "control-holdout-0-07", "probability": 0.0009629071411191139, "plan": [0, 1, 3, 2, 3, 3]}
+{"case_id": "control-holdout-0-08", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-0-09", "probability": 0.00027011001141837775, "plan": [0, 3, 3, 0, 1, 2]}
+{"case_id": "control-holdout-0-10", "probability": 0.0017895853071141804, "plan": [0, 3, 3, 3, 1, 2]}
+{"case_id": "control-holdout-0-11", "probability": 0.0011389256061402474, "plan": [0, 3, 1, 3, 1, 2]}
+{"case_id": "control-holdout-0-12", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-0-13", "probability": 0.0020025628964485307, "plan": [0, 0, 1, 3, 1, 2]}
+{"case_id": "control-holdout-0-14", "probability": 0.002880087352404977, "plan": [0, 0, 3, 1, 1, 2]}
+{"case_id": "control-holdout-0-15", "probability": 0.00031710007555121357, "plan": [0, 0, 3, 1, 0, 2]}
+{"case_id": "control-holdout-0-16", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-0-17", "probability": 0.0030372846270549612, "plan": [0, 3, 1, 3, 2, 3]}
+{"case_id": "control-holdout-0-18", "probability": 0.00251542410404177, "plan": [3, 0, 3, 1, 2, 3]}
+{"case_id": "control-holdout-0-19", "probability": 0.003419669140681965, "plan": [0, 1, 1, 2, 3, 3]}
+{"case_id": "control-holdout-0-20", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-0-21", "probability": 0.0017793479306835063, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-0-22", "probability": 0.0007906946471326439, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-0-23", "probability": 0.000710905404644453, "plan": [0, 0, 3, 1, 0, 2]}
+{"case_id": "control-holdout-0-24", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-0-25", "probability": 0.005742688916677046, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-0-26", "probability": 0.002164109075203357, "plan": [0, 3, 0, 1, 2, 3]}
+{"case_id": "control-holdout-0-27", "probability": 0.0018558135855408755, "plan": [3, 0, 3, 1, 2, 3]}
+{"case_id": "control-holdout-0-28", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-0-29", "probability": 0.0014985429966816453, "plan": [3, 0, 0, 1, 3, 2]}
+{"case_id": "control-holdout-0-30", "probability": 0.005367388269447992, "plan": [0, 0, 1, 3, 1, 2]}
+{"case_id": "control-holdout-0-31", "probability": 0.0004367807244046009, "plan": [3, 0, 1, 0, 1, 2]}
+{"case_id": "control-holdout-1-00", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-1-01", "probability": 0.0012999947926841198, "plan": [0, 3, 3, 1, 2, 3]}
+{"case_id": "control-holdout-1-02", "probability": 0.006024197387481034, "plan": [0, 3, 0, 1, 0, 2]}
+{"case_id": "control-holdout-1-03", "probability": 1.2917514864433631e-05, "plan": [3, 0, 1, 0, 3, 2]}
+{"case_id": "control-holdout-1-04", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-1-05", "probability": 9.597209203433368e-05, "plan": [3, 0, 1, 1, 3, 2]}
+{"case_id": "control-holdout-1-06", "probability": 0.002737794622167656, "plan": [3, 3, 0, 1, 3, 2]}
+{"case_id": "control-holdout-1-07", "probability": 0.004928858995112293, "plan": [0, 0, 3, 1, 3, 2]}
+{"case_id": "control-holdout-1-08", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-1-09", "probability": 0.0007585880152577375, "plan": [3, 0, 1, 3, 0, 2]}
+{"case_id": "control-holdout-1-10", "probability": 0.006933281030972745, "plan": [0, 1, 3, 2, 3, 3]}
+{"case_id": "control-holdout-1-11", "probability": 0.0009434058576112443, "plan": [3, 3, 0, 1, 1, 2]}
+{"case_id": "control-holdout-1-12", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-1-13", "probability": 0.00016982073019114615, "plan": [3, 0, 1, 3, 0, 2]}
+{"case_id": "control-holdout-1-14", "probability": 0.0018422556752265519, "plan": [0, 3, 1, 1, 3, 2]}
+{"case_id": "control-holdout-1-15", "probability": 0.0008905009567234503, "plan": [0, 0, 1, 0, 2, 3]}
+{"case_id": "control-holdout-1-16", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-1-17", "probability": 0.0003359184422536834, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-1-18", "probability": 0.022900492646189652, "plan": [0, 3, 1, 3, 1, 2]}
+{"case_id": "control-holdout-1-19", "probability": 0.0017672047059286323, "plan": [3, 3, 0, 3, 1, 2]}
+{"case_id": "control-holdout-1-20", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-1-21", "probability": 0.0004700700265340773, "plan": [0, 1, 3, 1, 0, 2]}
+{"case_id": "control-holdout-1-22", "probability": 0.0014620851784099618, "plan": [3, 3, 3, 0, 1, 2]}
+{"case_id": "control-holdout-1-23", "probability": 0.006058793306417918, "plan": [0, 3, 3, 1, 0, 2]}
+{"case_id": "control-holdout-1-24", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-1-25", "probability": 0.0019891589744281254, "plan": [0, 0, 0, 1, 0, 2]}
+{"case_id": "control-holdout-1-26", "probability": 0.005662232557480858, "plan": [3, 0, 3, 1, 1, 2]}
+{"case_id": "control-holdout-1-27", "probability": 0.0009361121278616889, "plan": [3, 0, 3, 1, 3, 2]}
+{"case_id": "control-holdout-1-28", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-1-29", "probability": 0.0004664939140205155, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-1-30", "probability": 0.00553108960344286, "plan": [3, 3, 0, 1, 2, 3]}
+{"case_id": "control-holdout-1-31", "probability": 0.00039823106898525905, "plan": [3, 3, 0, 3, 1, 2]}
+{"case_id": "control-holdout-2-00", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-2-01", "probability": 0.0011017004274791909, "plan": [0, 1, 1, 3, 1, 2]}
+{"case_id": "control-holdout-2-02", "probability": 0.0007551848355151535, "plan": [3, 3, 0, 1, 2, 3]}
+{"case_id": "control-holdout-2-03", "probability": 9.406208718905245e-05, "plan": [3, 0, 3, 0, 1, 2]}
+{"case_id": "control-holdout-2-04", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-2-05", "probability": 0.00032036325220613596, "plan": [0, 1, 0, 0, 0, 2]}
+{"case_id": "control-holdout-2-06", "probability": 0.0046091766764432135, "plan": [0, 1, 3, 0, 3, 2]}
+{"case_id": "control-holdout-2-07", "probability": 0.002712565455719036, "plan": [0, 1, 1, 2, 3, 3]}
+{"case_id": "control-holdout-2-08", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-2-09", "probability": 0.001731797500531843, "plan": [0, 0, 1, 2, 3, 3]}
+{"case_id": "control-holdout-2-10", "probability": 0.008732552862012525, "plan": [0, 3, 0, 1, 0, 2]}
+{"case_id": "control-holdout-2-11", "probability": 0.0027781936314095657, "plan": [0, 1, 0, 3, 2, 3]}
+{"case_id": "control-holdout-2-12", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-2-13", "probability": 2.878048443353093e-05, "plan": [0, 0, 1, 0, 0, 2]}
+{"case_id": "control-holdout-2-14", "probability": 0.0034243242147935418, "plan": [0, 1, 1, 3, 2, 3]}
+{"case_id": "control-holdout-2-15", "probability": 0.00010368235147726946, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-2-16", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-2-17", "probability": 0.0001563255931146281, "plan": [3, 3, 0, 1, 2, 3]}
+{"case_id": "control-holdout-2-18", "probability": 0.004186131716528848, "plan": [3, 0, 0, 1, 3, 2]}
+{"case_id": "control-holdout-2-19", "probability": 0.001957301862649278, "plan": [0, 1, 0, 2, 3, 3]}
+{"case_id": "control-holdout-2-20", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-2-21", "probability": 0.0006852972232090518, "plan": [0, 1, 3, 1, 1, 2]}
+{"case_id": "control-holdout-2-22", "probability": 0.003726368838640169, "plan": [0, 0, 3, 1, 3, 2]}
+{"case_id": "control-holdout-2-23", "probability": 0.005290818685277189, "plan": [0, 0, 0, 1, 2, 3]}
+{"case_id": "control-holdout-2-24", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-2-25", "probability": 0.0003371136585649454, "plan": [0, 3, 0, 1, 3, 2]}
+{"case_id": "control-holdout-2-26", "probability": 0.005691946518230715, "plan": [0, 0, 3, 3, 1, 2]}
+{"case_id": "control-holdout-2-27", "probability": 0.003084432766920788, "plan": [3, 0, 3, 0, 1, 2]}
+{"case_id": "control-holdout-2-28", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-2-29", "probability": 0.0006544839927473514, "plan": [0, 0, 1, 3, 2, 3]}
+{"case_id": "control-holdout-2-30", "probability": 0.002431380031212121, "plan": [3, 0, 3, 3, 1, 2]}
+{"case_id": "control-holdout-2-31", "probability": 0.0010301212067728796, "plan": [0, 1, 0, 0, 2, 3]}
+{"case_id": "control-holdout-3-00", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-3-01", "probability": 0.001959261067689551, "plan": [0, 1, 1, 1, 0, 2]}
+{"case_id": "control-holdout-3-02", "probability": 0.006972450071764483, "plan": [3, 0, 3, 1, 2, 3]}
+{"case_id": "control-holdout-3-03", "probability": 0.00310971443835116, "plan": [3, 0, 1, 0, 0, 2]}
+{"case_id": "control-holdout-3-04", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-3-05", "probability": 0.0002498680084422501, "plan": [3, 0, 1, 0, 1, 2]}
+{"case_id": "control-holdout-3-06", "probability": 0.0019684029201540317, "plan": [0, 3, 1, 1, 2, 3]}
+{"case_id": "control-holdout-3-07", "probability": 0.000982716501480482, "plan": [3, 0, 1, 1, 0, 2]}
+{"case_id": "control-holdout-3-08", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-3-09", "probability": 0.00029563480944228156, "plan": [3, 0, 1, 1, 3, 2]}
+{"case_id": "control-holdout-3-10", "probability": 0.0040761860482596305, "plan": [3, 0, 3, 1, 3, 2]}
+{"case_id": "control-holdout-3-11", "probability": 0.0007211577737353887, "plan": [0, 0, 1, 1, 3, 2]}
+{"case_id": "control-holdout-3-12", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-3-13", "probability": 0.00012449240046973222, "plan": [3, 3, 0, 1, 2, 3]}
+{"case_id": "control-holdout-3-14", "probability": 0.002422571851113718, "plan": [3, 0, 1, 1, 3, 2]}
+{"case_id": "control-holdout-3-15", "probability": 0.00011298520443135307, "plan": [0, 0, 1, 0, 2, 3]}
+{"case_id": "control-holdout-3-16", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-3-17", "probability": 0.004088691504214289, "plan": [0, 1, 1, 2, 3, 3]}
+{"case_id": "control-holdout-3-18", "probability": 0.0032662448879723816, "plan": [3, 0, 1, 1, 0, 2]}
+{"case_id": "control-holdout-3-19", "probability": 0.0011385243815444487, "plan": [0, 3, 0, 1, 2, 3]}
+{"case_id": "control-holdout-3-20", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-3-21", "probability": 0.0001989560382195622, "plan": [3, 0, 3, 1, 3, 2]}
+{"case_id": "control-holdout-3-22", "probability": 0.013709315093463622, "plan": [3, 0, 1, 0, 2, 3]}
+{"case_id": "control-holdout-3-23", "probability": 0.003582913294065643, "plan": [3, 0, 1, 3, 0, 2]}
+{"case_id": "control-holdout-3-24", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-3-25", "probability": 0.0018048853875228198, "plan": [0, 0, 3, 1, 3, 2]}
+{"case_id": "control-holdout-3-26", "probability": 0.023015327717690957, "plan": [0, 3, 3, 1, 3, 2]}
+{"case_id": "control-holdout-3-27", "probability": 0.001536933013962833, "plan": [0, 1, 1, 1, 1, 2]}
+{"case_id": "control-holdout-3-28", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-3-29", "probability": 0.0007459601679048495, "plan": [0, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-3-30", "probability": 0.018984646256836348, "plan": [0, 3, 1, 0, 0, 2]}
+{"case_id": "control-holdout-3-31", "probability": 9.586292845701309e-05, "plan": [0, 1, 1, 3, 1, 2]}
+{"case_id": "control-holdout-4-00", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-4-01", "probability": 0.0013767521196516596, "plan": [0, 0, 3, 0, 1, 2]}
+{"case_id": "control-holdout-4-02", "probability": 0.008732020554381026, "plan": [3, 0, 0, 1, 2, 3]}
+{"case_id": "control-holdout-4-03", "probability": 0.0007569587666739819, "plan": [0, 0, 0, 3, 1, 2]}
+{"case_id": "control-holdout-4-04", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-4-05", "probability": 0.0001409104863336942, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-4-06", "probability": 0.0003723639409544225, "plan": [3, 0, 0, 1, 2, 3]}
+{"case_id": "control-holdout-4-07", "probability": 1.3520667006761638e-05, "plan": [0, 0, 1, 2, 3, 3]}
+{"case_id": "control-holdout-4-08", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-4-09", "probability": 0.0002992907534305227, "plan": [0, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-4-10", "probability": 0.0009512271849598495, "plan": [0, 0, 1, 1, 2, 3]}
+{"case_id": "control-holdout-4-11", "probability": 0.0008470670662606781, "plan": [3, 0, 3, 0, 1, 2]}
+{"case_id": "control-holdout-4-12", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-4-13", "probability": 8.370898777046954e-05, "plan": [0, 0, 1, 1, 3, 2]}
+{"case_id": "control-holdout-4-14", "probability": 0.0014215724562278566, "plan": [3, 0, 0, 1, 2, 3]}
+{"case_id": "control-holdout-4-15", "probability": 0.000192700026031132, "plan": [3, 0, 0, 1, 3, 2]}
+{"case_id": "control-holdout-4-16", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-4-17", "probability": 7.781183774476273e-05, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-4-18", "probability": 0.004303591408439741, "plan": [3, 0, 3, 0, 1, 2]}
+{"case_id": "control-holdout-4-19", "probability": 0.00023548384400515237, "plan": [0, 0, 1, 1, 2, 3]}
+{"case_id": "control-holdout-4-20", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-4-21", "probability": 7.595253339139256e-05, "plan": [0, 3, 0, 1, 3, 2]}
+{"case_id": "control-holdout-4-22", "probability": 0.003729256486207827, "plan": [3, 0, 0, 0, 1, 2]}
+{"case_id": "control-holdout-4-23", "probability": 0.001127042443260598, "plan": [3, 0, 0, 1, 3, 2]}
+{"case_id": "control-holdout-4-24", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-4-25", "probability": 0.0014131275200440837, "plan": [0, 3, 3, 0, 1, 2]}
+{"case_id": "control-holdout-4-26", "probability": 0.01280344497819601, "plan": [3, 0, 0, 3, 1, 2]}
+{"case_id": "control-holdout-4-27", "probability": 0.0008805832996738145, "plan": [0, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-4-28", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-4-29", "probability": 3.1939087622758476e-05, "plan": [3, 0, 3, 0, 1, 2]}
+{"case_id": "control-holdout-4-30", "probability": 0.0003417324058012127, "plan": [0, 0, 1, 1, 1, 2]}
+{"case_id": "control-holdout-4-31", "probability": 7.90065758829786e-05, "plan": [0, 3, 3, 0, 1, 2]}
+{"case_id": "control-holdout-5-00", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-5-01", "probability": 0.0005338388649482626, "plan": [3, 0, 3, 0, 1, 2]}
+{"case_id": "control-holdout-5-02", "probability": 0.004117300421643314, "plan": [0, 0, 3, 1, 1, 2]}
+{"case_id": "control-holdout-5-03", "probability": 0.00023533529895702727, "plan": [0, 3, 0, 1, 2, 3]}
+{"case_id": "control-holdout-5-04", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-5-05", "probability": 3.2097269274506685e-05, "plan": [0, 0, 3, 1, 1, 2]}
+{"case_id": "control-holdout-5-06", "probability": 0.0038016376673431756, "plan": [3, 0, 0, 3, 1, 2]}
+{"case_id": "control-holdout-5-07", "probability": 0.00047744424740183696, "plan": [0, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-5-08", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-5-09", "probability": 0.0007805933459341068, "plan": [0, 3, 0, 3, 1, 2]}
+{"case_id": "control-holdout-5-10", "probability": 0.0035926560601485724, "plan": [0, 0, 1, 3, 3, 2]}
+{"case_id": "control-holdout-5-11", "probability": 0.0004182139557501071, "plan": [0, 3, 3, 0, 1, 2]}
+{"case_id": "control-holdout-5-12", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-5-13", "probability": 0.0005381863242582298, "plan": [3, 0, 0, 1, 0, 2]}
+{"case_id": "control-holdout-5-14", "probability": 0.0008290158728004134, "plan": [0, 3, 0, 1, 2, 3]}
+{"case_id": "control-holdout-5-15", "probability": 0.000658006931044958, "plan": [0, 3, 0, 3, 1, 2]}
+{"case_id": "control-holdout-5-16", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-5-17", "probability": 0.005193375435153165, "plan": [0, 3, 0, 1, 0, 2]}
+{"case_id": "control-holdout-5-18", "probability": 0.0006861427867874254, "plan": [0, 0, 1, 3, 3, 2]}
+{"case_id": "control-holdout-5-19", "probability": 0.0001387081785500116, "plan": [0, 0, 3, 0, 1, 2]}
+{"case_id": "control-holdout-5-20", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-5-21", "probability": 0.0003117469124424499, "plan": [0, 3, 0, 3, 1, 2]}
+{"case_id": "control-holdout-5-22", "probability": 0.006624100437512406, "plan": [3, 0, 0, 1, 2, 3]}
+{"case_id": "control-holdout-5-23", "probability": 5.4177616854548174e-05, "plan": [0, 0, 1, 3, 2, 3]}
+{"case_id": "control-holdout-5-24", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-5-25", "probability": 4.8306674164087275e-05, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-5-26", "probability": 0.0055344272192147615, "plan": [3, 0, 0, 0, 1, 2]}
+{"case_id": "control-holdout-5-27", "probability": 0.0004679539399755732, "plan": [0, 0, 0, 1, 1, 2]}
+{"case_id": "control-holdout-5-28", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-5-29", "probability": 5.4763849484198103e-05, "plan": [0, 3, 0, 1, 3, 2]}
+{"case_id": "control-holdout-5-30", "probability": 0.0007307002352240933, "plan": [0, 3, 3, 0, 1, 2]}
+{"case_id": "control-holdout-5-31", "probability": 4.127386239160322e-05, "plan": [0, 0, 0, 1, 1, 2]}
+{"case_id": "control-holdout-6-00", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-6-01", "probability": 0.00043243170937349305, "plan": [0, 0, 1, 0, 1, 2]}
+{"case_id": "control-holdout-6-02", "probability": 0.0027060192406172592, "plan": [3, 0, 0, 3, 1, 2]}
+{"case_id": "control-holdout-6-03", "probability": 5.6042225706324354e-05, "plan": [0, 0, 1, 3, 3, 2]}
+{"case_id": "control-holdout-6-04", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-6-05", "probability": 0.00047504396544534316, "plan": [3, 0, 0, 3, 1, 2]}
+{"case_id": "control-holdout-6-06", "probability": 0.0005551224262222618, "plan": [0, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-6-07", "probability": 0.00043087879401005496, "plan": [3, 0, 0, 1, 0, 2]}
+{"case_id": "control-holdout-6-08", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-6-09", "probability": 0.0007606064717541606, "plan": [0, 0, 3, 1, 0, 2]}
+{"case_id": "control-holdout-6-10", "probability": 0.0006066725356341863, "plan": [0, 0, 1, 1, 1, 2]}
+{"case_id": "control-holdout-6-11", "probability": 0.00019494695584561334, "plan": [0, 0, 1, 0, 0, 2]}
+{"case_id": "control-holdout-6-12", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-6-13", "probability": 0.0001977854754410461, "plan": [3, 0, 0, 1, 0, 2]}
+{"case_id": "control-holdout-6-14", "probability": 0.004124922489035191, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-6-15", "probability": 0.0003179732725831355, "plan": [0, 3, 0, 1, 3, 2]}
+{"case_id": "control-holdout-6-16", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-6-17", "probability": 4.208500726195758e-05, "plan": [0, 0, 0, 1, 2, 3]}
+{"case_id": "control-holdout-6-18", "probability": 8.290309970609747e-05, "plan": [3, 0, 0, 3, 1, 2]}
+{"case_id": "control-holdout-6-19", "probability": 0.004018320660121327, "plan": [0, 0, 3, 0, 1, 2]}
+{"case_id": "control-holdout-6-20", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-6-21", "probability": 0.0003177326706167884, "plan": [0, 3, 0, 1, 0, 2]}
+{"case_id": "control-holdout-6-22", "probability": 0.0029964795365727184, "plan": [0, 0, 1, 0, 3, 2]}
+{"case_id": "control-holdout-6-23", "probability": 9.446602055634621e-07, "plan": [3, 0, 0, 1, 1, 2]}
+{"case_id": "control-holdout-6-24", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-6-25", "probability": 0.0009130384315227234, "plan": [3, 0, 0, 1, 1, 2]}
+{"case_id": "control-holdout-6-26", "probability": 0.0003537118391929507, "plan": [3, 0, 0, 1, 1, 2]}
+{"case_id": "control-holdout-6-27", "probability": 0.0007459319412385871, "plan": [0, 3, 0, 3, 1, 2]}
+{"case_id": "control-holdout-6-28", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-6-29", "probability": 8.034871672349079e-05, "plan": [0, 0, 1, 3, 0, 2]}
+{"case_id": "control-holdout-6-30", "probability": 0.0004819328665858356, "plan": [0, 3, 0, 1, 0, 2]}
+{"case_id": "control-holdout-6-31", "probability": 0.0010086226783691827, "plan": [0, 0, 1, 0, 0, 2]}
+{"case_id": "control-holdout-7-00", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-7-01", "probability": 0.00024193059626737823, "plan": [0, 3, 0, 1, 3, 2]}
+{"case_id": "control-holdout-7-02", "probability": 0.0011503583685739313, "plan": [0, 0, 0, 1, 3, 2]}
+{"case_id": "control-holdout-7-03", "probability": 9.339157215051272e-05, "plan": [0, 0, 0, 1, 2, 3]}
+{"case_id": "control-holdout-7-04", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-7-05", "probability": 7.255138968181312e-06, "plan": [0, 0, 1, 2, 3, 3]}
+{"case_id": "control-holdout-7-06", "probability": 0.0008684276043348217, "plan": [0, 0, 1, 1, 3, 2]}
+{"case_id": "control-holdout-7-07", "probability": 1.2753529702368619e-05, "plan": [0, 0, 1, 2, 3, 3]}
+{"case_id": "control-holdout-7-08", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-7-09", "probability": 2.0148687835376463e-05, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-7-10", "probability": 0.002292153323656417, "plan": [0, 3, 0, 3, 1, 2]}
+{"case_id": "control-holdout-7-11", "probability": 0.00011081271285171132, "plan": [3, 0, 3, 0, 1, 2]}
+{"case_id": "control-holdout-7-12", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-7-13", "probability": 0.00017725966246982672, "plan": [0, 0, 1, 2, 3, 3]}
+{"case_id": "control-holdout-7-14", "probability": 0.0013797944161970123, "plan": [0, 3, 0, 1, 3, 2]}
+{"case_id": "control-holdout-7-15", "probability": 0.00015865399405966496, "plan": [0, 0, 0, 0, 1, 2]}
+{"case_id": "control-holdout-7-16", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-7-17", "probability": 0.00017024725994249163, "plan": [3, 0, 3, 0, 1, 2]}
+{"case_id": "control-holdout-7-18", "probability": 0.01165187838314067, "plan": [0, 0, 0, 3, 1, 2]}
+{"case_id": "control-holdout-7-19", "probability": 9.508563740598376e-05, "plan": [3, 0, 3, 0, 1, 2]}
+{"case_id": "control-holdout-7-20", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-7-21", "probability": 0.001989220301371468, "plan": [0, 3, 0, 1, 1, 2]}
+{"case_id": "control-holdout-7-22", "probability": 0.004467668911875706, "plan": [3, 0, 3, 0, 1, 2]}
+{"case_id": "control-holdout-7-23", "probability": 0.00012251577915158487, "plan": [3, 0, 0, 1, 2, 3]}
+{"case_id": "control-holdout-7-24", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-7-25", "probability": 0.0032353052431669483, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-7-26", "probability": 0.003545218664000989, "plan": [3, 0, 0, 1, 0, 2]}
+{"case_id": "control-holdout-7-27", "probability": 5.39067013551809e-05, "plan": [3, 0, 0, 0, 1, 2]}
+{"case_id": "control-holdout-7-28", "probability": 0.0, "plan": null}
+{"case_id": "control-holdout-7-29", "probability": 0.0008042436443965398, "plan": [0, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-7-30", "probability": 8.893782242966354e-05, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "control-holdout-7-31", "probability": 0.0006870263356442946, "plan": [0, 0, 3, 1, 2, 3]}

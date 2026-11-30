@@ -1,0 +1,9 @@
+{
+  "protocol_commit": "30a1445",
+  "files": {
+    "experiments/budget-controls-v2/results/complete.json": "37e4d751056ec2a58e239064c42e5cb163214c3e37b41be4cd4ede06ed61d691",
+    "experiments/budget-controls-v2/results/oracles.jsonl": "2c838a7fef7df9e64c3396b6c8ab154838a6e0e01f6c48c1568e304eafc2016d",
+    "experiments/budget-controls-v2/results/routes.jsonl": "7aa6e0875ad33d2465bcdcc70c2184e45e3793a18e7689b135d995c4d77a16c8"
+  },
+  "outcomes_not_inspected": true
+}
