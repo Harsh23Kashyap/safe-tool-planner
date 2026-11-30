@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Replay 512 finite planning workflows, compare constrained-search results and check a personal six-step plan. Research inspired by likelihood tree search."
+    />
+    <title>Safe Tool Planner · Harsh Kashyap</title>
+    <link
+      rel="preload"
+      href="fonts/archivo-black-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/dm-sans-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <style id="ui-page-styles"></style>
+    <script src="policy.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#bench-title">Skip to the workflow bench</a>
+    <main id="ui-content">
+      <header class="masthead">
+        <a class="wordmark" href="#top"
+          ><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
+            <path
+              d="M3 4h26v24H3zM3 12h26M12 12v16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            />
+            <path
+              d="m17 20 3 3 5-7"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            /></svg
+          >Safe Tool Planner</a
+        >
+        <nav aria-label="Main">
+          <a href="#bench-title">Try a plan</a
+          ><a href="#findings-title">Results</a
+          ><a href="https://github.com/Harsh23Kashyap/safe-tool-planner">Code</a
+          ><button id="theme" type="button" aria-pressed="false">
+            Dark theme
+          </button>
+        </nav>
+      </header>
+      <section class="hero" id="top" aria-labelledby="title">
+        <div class="hero-copy">
+          <p class="byline">A planning study by Harsh Kashyap</p>
+          <h1 id="title">Every step has<br />a condition.</h1>
+          <p class="lede">
+            Conditioned search completes 188 of 192 solvable workflows. A simple
+            goal rule completes 192. Replay the plans and inspect the tradeoff.
+          </p>
+          <a class="primary" href="#bench-title"
+            >Replay a workflow <span aria-hidden="true">↗</span></a
+          >
+          <p class="scope">
+            Authored six-step simulator · Known rules · Zero external tool
+            actions
+          </p>
+        </div>
+        <figure class="hero-figure">
+          <svg
+            viewBox="0 0 500 350"
+            role="img"
+            aria-labelledby="hero-svg-title hero-svg-desc"
+          >
+            <title id="hero-svg-title">
+              A plan passing through three policy gates
+            </title>
+            <desc id="hero-svg-desc">
+              Inspect the input, transform a current version and check
+              permission before export. The drawing illustrates the workflow
+              grammar.
+            </desc>
+            <defs>
+              <pattern
+                id="draft-grid"
+                width="20"
+                height="20"
+                patternUnits="userSpaceOnUse"
+              >
+                <path
+                  d="M20 0H0V20"
+                  fill="none"
+                  stroke="#5b614a"
+                  stroke-width=".4"
+                />
+              </pattern>
+            </defs>
+            <rect width="500" height="350" fill="url(#draft-grid)" />
+            <path
+              class="hero-route"
+              d="M50 260h100v-95h100v80h105V90h95"
+              fill="none"
+              stroke="#e7b94c"
+              stroke-width="7"
+            />
+            <g fill="#252a20" stroke="#e7b94c" stroke-width="2">
+              <rect x="30" y="236" width="110" height="48" rx="3" />
+              <rect x="195" y="141" width="110" height="48" rx="3" />
+              <rect x="335" y="66" width="130" height="48" rx="3" />
+            </g>
+            <g fill="#f6f2e6" text-anchor="middle">
+              <text x="85" y="266">Inspect</text>
+              <text x="250" y="171">Transform</text>
+              <text x="400" y="96">Export</text>
+            </g>
+            <g fill="#e7b94c">
+              <circle cx="150" cy="213" r="7" />
+              <circle cx="322" cy="245" r="7" />
+              <circle cx="355" cy="132" r="7" />
+            </g>
+            <g fill="#d3d5c9">
+              <text x="168" y="218">Checks</text>
+              <text x="265" y="280">Freshness</text>
+              <text x="370" y="138">Permission</text>
+            </g>
+            <path
+              d="m141 67 12 12 24-31"
+              fill="none"
+              stroke="#e7b94c"
+              stroke-width="3"
+            />
+            <text x="40" y="36" fill="#d3d5c9">
+              Finite workflow / four available actions
+            </text>
+            <text x="40" y="324" fill="#d3d5c9">
+              Wait is allowed. Skipping a gate is not.
+            </text>
+          </svg>
+          <figcaption>
+            Illustration of the simulator’s rules. Saved measurements appear
+            below.
+          </figcaption>
+        </figure>
+      </section>
+      <section class="finding-opening" aria-labelledby="finding-opening-title">
+        <p class="section-number">The finding</p>
+        <h2 id="finding-opening-title">
+          More completed plans.<br />More to check.
+        </h2>
+        <div>
+          <p>
+            Conditioned search found <strong>188 of 192</strong> feasible
+            completions in the stronger-control follow-up. A simple
+            goal-distance rule found <strong>192</strong>. Conditioned search
+            certified <strong>zero</strong> as optimal.
+          </p>
+          <p class="quiet">
+            The original certified-completion target failed. The follow-up was
+            registered after that result, using new case identities.
+          </p>
+          <a href="#findings-title">Compare all methods ↓</a>
+        </div>
+      </section>
+      <details class="bench-shell" id="bench-disclosure">
+        <summary class="bench-open">Open the workflow bench</summary>
+        <section class="bench" aria-labelledby="bench-title">
+          <div class="section-heading">
+            <div>
+              <p class="section-number">Try the application</p>
+              <h2 id="bench-title" tabindex="-1">The workflow bench</h2>
+            </div>
+            <button id="motion" type="button" aria-pressed="false">
+              Motion on
+            </button>
+          </div>
+          <p>
+            Replay a saved plan or edit a personal sequence. The policy checks
+            remain visible at every step.
+          </p>
+          <div id="load-status" role="status">Loading saved workflows…</div>
+          <button id="retry" type="button" hidden>Retry loading</button
+          ><noscript
+            ><p>
+              The interactive bench needs JavaScript. The findings below and the
+              repository’s saved results remain readable.
+            </p></noscript
+          >
+          <div
+            class="example-buttons"
+            role="group"
+            aria-label="Illustrative saved examples"
+          >
+            <button data-example="missed_completion">A missed completion</button
+            ><button data-example="higher_likelihood">
+              A likelihood tradeoff</button
+            ><button data-example="certified_optimum">
+              An exact certificate</button
+            ><button data-example="permission_denied">
+              Permission missing
+            </button>
+          </div>
+          <details id="case-browser">
+            <summary>Browse all 512 workflows</summary>
+            <div class="filters">
+              <label
+                >Search case ID<input
+                  id="case-search"
+                  type="search"
+                  maxlength="100" /></label
+              ><label
+                >Cohort<select id="cohort-filter">
+                  <option value="all">Both cohorts</option>
+                  <option value="followup">Stronger-control follow-up</option>
+                  <option value="original">Original study</option>
+                </select></label
+              ><label
+                >Permission<select id="permission-filter">
+                  <option value="all">All policies</option>
+                  <option value="yes">Export permitted</option>
+                  <option value="no">Export prohibited</option>
+                </select></label
+              ><label
+                >Family<select id="family-filter">
+                  <option value="all">All families</option>
+                  <option>0</option>
+                  <option>1</option>
+                  <option>2</option>
+                  <option>3</option>
+                  <option>4</option>
+                  <option>5</option>
+                  <option>6</option>
+                  <option>7</option>
+                </select></label
+              >
+            </div>
+            <p id="case-count" role="status"></p>
+            <div
+              id="case-list"
+              role="region"
+              class="case-list"
+              tabindex="0"
+              aria-label="Matching workflow cases"
+            ></div>
+          </details>
+          <div id="case-workspace" hidden>
+            <div class="case-heading">
+              <div>
+                <h3 id="case-title"></h3>
+                <p id="case-description"></p>
+              </div>
+              <p id="cohort-label" class="cohort-label"></p>
+            </div>
+            <div
+              id="methods"
+              class="method-buttons"
+              role="group"
+              aria-label="Saved search method"
+            ></div>
+            <p id="plan-status" class="plan-status" role="status"></p>
+            <figure
+              class="workflow-figure"
+              tabindex="0"
+              aria-label="Scrollable six-step workflow diagram"
+            >
+              <div id="workflow"></div>
+              <figcaption id="workflow-caption"></figcaption>
+            </figure>
+            <div class="playback">
+              <button id="previous" type="button">Previous step</button
+              ><button id="play" type="button">Play once</button
+              ><button id="next" type="button">Next step</button
+              ><button id="reset" type="button">Reset</button
+              ><output id="step-count" aria-live="polite">Step 0 of 6</output>
+            </div>
+            <div class="policy-strip" id="policy-state"></div>
+            <p id="step-explanation" role="status"></p>
+            <details>
+              <summary>Inspect this method’s actual search trace</summary>
+              <p>
+                Each prefix evaluation reveals four authored probabilities.
+                Rejected actions show the simulator’s explicit policy reason.
+              </p>
+              <div id="trace-list"></div>
+            </details>
+            <details id="personal">
+              <summary>Edit and export a personal sandbox plan</summary>
+              <p>
+                These edits stay separate from the saved experiment. Export the
+                JSON and check it with the project’s local CLI.
+              </p>
+              <div id="plan-inputs" class="plan-inputs"></div>
+              <label for="personal-note">Your review note</label
+              ><textarea
+                id="personal-note"
+                maxlength="2000"
+                rows="3"
+              ></textarea>
+              <p id="personal-result" role="status"></p>
+              <div class="personal-actions">
+                <button id="use-saved" type="button">Use saved plan</button
+                ><button id="export-plan" type="button">
+                  Export review JSON</button
+                ><button id="clear-personal" type="button">
+                  Clear personal plan</button
+                ><button id="undo-personal" type="button" disabled>
+                  Undo clear
+                </button>
+              </div>
+              <p id="storage-status" role="status"></p>
+              <p>
+                Local check: <code>python planner.py check your-plan.json</code>
+              </p>
+            </details>
+          </div>
+          <p class="selection-note">
+            The four example shortcuts are selected after the run to illustrate
+            named outcomes. Each uses the minimum SHA256 case identity within
+            its outcome set; none is a representative sample.
+          </p>
+        </section>
+      </details>
+      <section class="results" aria-labelledby="findings-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-number">Read the evidence</p>
+            <h2 id="findings-title">Completion has a cost.</h2>
+          </div>
+        </div>
+        <p>
+          Follow-up: 256 cases, including 192 solvable and 64 without export
+          permission. Every searching method gets at most twelve evaluations.
+        </p>
+        <figure>
+          <div id="discovery-chart"></div>
+          <figcaption>
+            Feasible completions among the same 192 solvable workflows.
+            Width-one beam uses six evaluations and width-two uses eleven.
+          </figcaption>
+        </figure>
+        <details>
+          <summary>Show all measured counts and likelihood regret</summary>
+          <div
+            id="result-table"
+            role="region"
+            class="table-wrap"
+            tabindex="0"
+            aria-label="All method measurements"
+          ></div>
+          <p>
+            Regret is measured only among the plans each method discovers. Its
+            means condition on different case subsets and do not establish
+            population utility.
+          </p>
+          <figure>
+            <div
+              id="tradeoff-chart"
+              role="region"
+              tabindex="0"
+              aria-label="Discovery and regret figure"
+            ></div>
+            <figcaption>
+              Discovery versus mean log-likelihood regret among discoveries.
+              Lower regret is closer to the finite feasible optimum; likelihood
+              is an authored preference.
+            </figcaption>
+          </figure>
+        </details>
+        <details>
+          <summary>Paired comparisons and the failed original endpoint</summary>
+          <div
+            id="paired-chart"
+            role="region"
+            tabindex="0"
+            aria-label="Paired comparison figure"
+          ></div>
+          <div
+            id="paired-table"
+            role="region"
+            class="table-wrap"
+            tabindex="0"
+            aria-label="Paired discovery comparisons"
+          ></div>
+          <p>
+            The follow-up contrast against width-two beam is +33.33 pp, 95%
+            interval 27.08–39.58 pp. Against goal-distance it is −2.08 pp,
+            interval −4.17 to −0.52 pp. Bootstrap resamples cases within eight
+            fixed authored families, with 2,000 draws.
+          </p>
+          <p>
+            The original 256-case study found zero certified completions for
+            every method. Its primary difference and interval are both zero; the
+            three-point target failed. Its width-four beam reached no terminal
+            plan at this budget. That limitation motivated the separately frozen
+            follow-up and the additional controls.
+          </p>
+        </details>
+        <details>
+          <summary>Paper, implementation, protocols and reproduction</summary>
+          <p>
+            This work builds on computational uncertainty in
+            <a href="https://arxiv.org/abs/2407.03951"
+              >Uncertainty-Guided Likelihood Tree Search</a
+            >. The published paper and six selected files of
+            <a
+              href="https://github.com/JuliaGrosse/ults/tree/13c624fdd7adee17c7c038e643a40d343cf234a8"
+              >the pinned author implementation</a
+            >
+            were inspected. The unchanged implementation was exercised
+            separately in finite adapter fixtures.
+          </p>
+          <p>
+            Our search methods use a global frontier, explicit constraints and
+            exact training suffix supervision. They are adaptations, with
+            substantial offline information. They do not reproduce the paper’s
+            LLM experiments or learn unknown policies.
+          </p>
+          <p>
+            All 3,840 method records pass independent policy, probability,
+            oracle and frontier checks and fresh deterministic replay. Thirteen
+            workflow and packet tests pass. Independent checking does not
+            reimplement acquisition or prior fitting. First timeouts, the timing
+            amendment and the empirical-prior shape failure are preserved.
+          </p>
+          <p>
+            <a
+              href="https://github.com/Harsh23Kashyap/safe-tool-planner/blob/main/PROTOCOL.md"
+              >Original protocol</a
+            >
+            ·
+            <a
+              href="https://github.com/Harsh23Kashyap/safe-tool-planner/blob/main/experiments/budget-controls-v2/PROTOCOL.md"
+              >Follow-up protocol</a
+            >
+            ·
+            <a
+              href="https://github.com/Harsh23Kashyap/safe-tool-planner/blob/main/FINDINGS.md"
+              >Full findings and commands</a
+            >
+          </p>
+        </details>
+        <details>
+          <summary>Scope and unfinished questions</summary>
+          <p>
+            The four-action grammar, synthetic probabilities, known policy and
+            six-step horizon limit these results. Held-out combinations remain
+            inside the authored family. Unknown requirements, actual tool
+            permissions, concurrent state change, crash recovery, real-model
+            performance and human usefulness are untested. A frontier
+            certificate concerns the finite likelihood optimum; it does not
+            certify real-world safety.
+          </p>
+        </details>
+      </section>
+      <footer>
+        <p>
+          Built by
+          <a href="mailto:harsh.kashyap2001@gmail.com">Harsh Kashyap</a> ·
+          Research prototype
+        </p>
+        <a href="https://github.com/Harsh23Kashyap/safe-tool-planner"
+          >Source, saved results and local checker ↗</a
+        >
+      </footer>
+    </main>
+    <!--EDITOR-->
+  </body>
+</html>

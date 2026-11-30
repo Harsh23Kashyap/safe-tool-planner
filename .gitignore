@@ -4,3 +4,8 @@ papers/
 sources/
 .claude/
 analysis/fixture-cache/
+
+analysis/
+dist/
+website/data/
+website/qa/
