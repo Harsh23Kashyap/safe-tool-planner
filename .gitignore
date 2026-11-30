@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+papers/
+sources/
+.claude/
+analysis/fixture-cache/

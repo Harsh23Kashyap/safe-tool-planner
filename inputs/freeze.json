@@ -1,0 +1,14 @@
+{
+  "status": "frozen_before_collection",
+  "files": {
+    "PROTOCOL.md": "07f5c4ace81e4a49801ec336f4331f4c91a9792ee818a6f71a7a22db7239e41c",
+    "study.py": "9963327fa92a570409853207184012554e2af11ae34d9a9d579c07d5745d6a80",
+    "test_workflow.py": "a5a7a3f487f085f9dfcdc3f8be6bf0f34884eee947966f2702cacbf582ed51a4",
+    "inputs/cohort.json": "e8024d23e66fc3d3f5a43d4a9e4478c204a197ed298e2c4c9486c48edd928d14",
+    "inputs/requirements.lock.txt": "8532953aa6cef3597602c2a8763b6eeb59c3cc9034eaf19185bc58a6d72090ae"
+  },
+  "test_outcomes_observed": false,
+  "training_cases": 128,
+  "test_cases": 256,
+  "expected_records": 1536
+}
