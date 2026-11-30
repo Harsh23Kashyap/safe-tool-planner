@@ -540,7 +540,7 @@
     }
     const labelPositions = {
       goal_distance: [535, 55],
-      conditioned_prior: [535, 280],
+      conditioned_prior: [500, 280],
       shared_prior: [475, 190],
       beam_width2: [325, 260],
       beam_width1: [190, 165],
@@ -550,7 +550,7 @@
       const x = 65 + (point.x / 192) * 600,
         y = 285 - (point.y / 3) * 230,
         [lx, ly] = labelPositions[point.method];
-      plot += `<line class="axis" x1="${x}" x2="${lx + 35}" y1="${y}" y2="${ly + 4}"/><circle cx="${x}" cy="${y}" r="6"/><text x="${lx}" y="${ly}">${names[point.method]}</text>`;
+      plot += `<line class="axis" x1="${x}" x2="${lx < x ? lx + names[point.method].length * 7 + 8 : lx - 8}" y1="${y}" y2="${ly - 4}"/><circle cx="${x}" cy="${y}" r="6"/><text x="${lx}" y="${ly}">${names[point.method]}</text>`;
     }
     plot += "</svg>";
     $("tradeoff-chart").innerHTML = plot;
