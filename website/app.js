@@ -207,7 +207,7 @@
       button.append(
         element(
           "small",
-          `${row.checks} inspections · export ${row.permission ? "permitted" : "prohibited"}`,
+          `${row.checks} inspection${row.checks === 1 ? "" : "s"} · export ${row.permission ? "permitted" : "prohibited"}`,
         ),
       );
       fragment.append(button);
@@ -382,6 +382,7 @@
       const select = element("select");
       select.id = `personal-action-${i}`;
       select.dataset.actionIndex = String(i);
+      select.setAttribute("aria-describedby", "personal-result");
       select.append(new Option("Choose an action", ""));
       for (const action of actions) select.append(new Option(action, action));
       select.value = saved.plan[i] || "";
@@ -398,6 +399,13 @@
   function updatePersonalResult() {
     const saved = currentPersonal();
     const result = inspectPlan(saved.plan.map((x) => actions.indexOf(x)));
+    for (const [index, select] of [
+      ...$("plan-inputs").querySelectorAll("select"),
+    ].entries())
+      select.setAttribute(
+        "aria-invalid",
+        String(index === result.firstInvalid),
+      );
     $("personal-result").textContent = !result.legal
       ? `Blocked at step ${result.firstInvalid + 1}: ${result.frames[result.firstInvalid + 1].reason}`
       : result.completed
