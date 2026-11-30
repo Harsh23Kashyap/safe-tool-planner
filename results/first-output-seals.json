@@ -1,0 +1,12 @@
+{
+  "input_commit": "6dd1296",
+  "files": {
+    "results/complete.json": "051d3070c4d16e7c66de5059277320416ae5cb3efd4fe16c6ac86ec4adead85a",
+    "results/inputs.json": "e8024d23e66fc3d3f5a43d4a9e4478c204a197ed298e2c4c9486c48edd928d14",
+    "results/oracles.jsonl": "71bab530fed17482ef6b95f46945bbea976c48dfcc7ad96693c9edf249777936",
+    "results/priors.json": "71efcb3f3fc744575fbcbe612b1785f1cd4f6428d9da5e7afa752c9e254221e9",
+    "results/routes.jsonl": "035199d5c158bb78750e7deaba2be519084a78ccfd4f5b818e3367c242545d54",
+    "results/training-oracles.json": "f673a0a1d935d2a3fa630a672e1cd727870e090b192649838df944dd03ba9742"
+  },
+  "analysis_not_started": true
+}

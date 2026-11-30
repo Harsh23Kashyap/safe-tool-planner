@@ -1,0 +1,256 @@
+{"case_id": "test-0-00", "probability": 0.0, "plan": null}
+{"case_id": "test-0-01", "probability": 0.00015977499591588622, "plan": [3, 3, 3, 0, 1, 2]}
+{"case_id": "test-0-02", "probability": 0.0018564403052048538, "plan": [0, 3, 1, 1, 2, 3]}
+{"case_id": "test-0-03", "probability": 0.00017267041792875986, "plan": [3, 0, 3, 0, 1, 2]}
+{"case_id": "test-0-04", "probability": 0.0, "plan": null}
+{"case_id": "test-0-05", "probability": 1.805778379088e-05, "plan": [0, 0, 0, 3, 1, 2]}
+{"case_id": "test-0-06", "probability": 0.0022961333989859824, "plan": [0, 0, 0, 3, 1, 2]}
+{"case_id": "test-0-07", "probability": 0.0010409625088692001, "plan": [0, 3, 3, 3, 1, 2]}
+{"case_id": "test-0-08", "probability": 0.0, "plan": null}
+{"case_id": "test-0-09", "probability": 0.0002806426280597622, "plan": [0, 1, 3, 2, 3, 3]}
+{"case_id": "test-0-10", "probability": 0.003487908834346519, "plan": [0, 0, 3, 1, 3, 2]}
+{"case_id": "test-0-11", "probability": 0.0007785179629746896, "plan": [0, 1, 0, 2, 3, 3]}
+{"case_id": "test-0-12", "probability": 0.0, "plan": null}
+{"case_id": "test-0-13", "probability": 0.000295191724989305, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "test-0-14", "probability": 0.001557477633985941, "plan": [0, 1, 1, 3, 1, 2]}
+{"case_id": "test-0-15", "probability": 0.0003614447428760283, "plan": [0, 0, 3, 1, 2, 3]}
+{"case_id": "test-0-16", "probability": 0.0, "plan": null}
+{"case_id": "test-0-17", "probability": 0.001997888416220577, "plan": [0, 1, 0, 2, 3, 3]}
+{"case_id": "test-0-18", "probability": 0.0037082126486713655, "plan": [0, 1, 0, 2, 3, 3]}
+{"case_id": "test-0-19", "probability": 0.0010549222684811408, "plan": [0, 0, 3, 0, 1, 2]}
+{"case_id": "test-0-20", "probability": 0.0, "plan": null}
+{"case_id": "test-0-21", "probability": 0.0027092938259527534, "plan": [0, 1, 3, 0, 1, 2]}
+{"case_id": "test-0-22", "probability": 0.0167806703804786, "plan": [0, 3, 1, 2, 3, 3]}
+{"case_id": "test-0-23", "probability": 0.0003686372536753232, "plan": [3, 3, 0, 1, 1, 2]}
+{"case_id": "test-0-24", "probability": 0.0, "plan": null}
+{"case_id": "test-0-25", "probability": 0.0018448382243097762, "plan": [0, 3, 3, 3, 1, 2]}
+{"case_id": "test-0-26", "probability": 0.006703739317644116, "plan": [0, 1, 3, 1, 3, 2]}
+{"case_id": "test-0-27", "probability": 0.0008460141399722263, "plan": [0, 3, 0, 1, 0, 2]}
+{"case_id": "test-0-28", "probability": 0.0, "plan": null}
+{"case_id": "test-0-29", "probability": 0.0015827750990410553, "plan": [3, 0, 1, 2, 3, 3]}
+{"case_id": "test-0-30", "probability": 0.002113303334596418, "plan": [3, 0, 0, 1, 3, 2]}
+{"case_id": "test-0-31", "probability": 0.007365479190459442, "plan": [0, 3, 3, 0, 1, 2]}
+{"case_id": "test-1-00", "probability": 0.0, "plan": null}
+{"case_id": "test-1-01", "probability": 0.0023981559429340758, "plan": [0, 0, 3, 0, 1, 2]}
+{"case_id": "test-1-02", "probability": 0.0008187675466597398, "plan": [0, 3, 0, 1, 1, 2]}
+{"case_id": "test-1-03", "probability": 0.005365635757293296, "plan": [0, 0, 1, 3, 3, 2]}
+{"case_id": "test-1-04", "probability": 0.0, "plan": null}
+{"case_id": "test-1-05", "probability": 0.00028878400745737553, "plan": [3, 0, 3, 1, 0, 2]}
+{"case_id": "test-1-06", "probability": 0.008110582246652337, "plan": [0, 1, 1, 0, 0, 2]}
+{"case_id": "test-1-07", "probability": 0.00017813639613636169, "plan": [0, 1, 2, 3, 3, 3]}
+{"case_id": "test-1-08", "probability": 0.0, "plan": null}
+{"case_id": "test-1-09", "probability": 0.0011305702221601412, "plan": [3, 3, 0, 1, 3, 2]}
+{"case_id": "test-1-10", "probability": 0.0013727041692719233, "plan": [3, 3, 0, 1, 1, 2]}
+{"case_id": "test-1-11", "probability": 3.646438414854215e-05, "plan": [3, 0, 3, 1, 1, 2]}
+{"case_id": "test-1-12", "probability": 0.0, "plan": null}
+{"case_id": "test-1-13", "probability": 0.0003799711934542537, "plan": [3, 0, 1, 3, 3, 2]}
+{"case_id": "test-1-14", "probability": 0.008608935068007998, "plan": [3, 0, 1, 0, 1, 2]}
+{"case_id": "test-1-15", "probability": 0.0004724705450745303, "plan": [3, 0, 3, 0, 1, 2]}
+{"case_id": "test-1-16", "probability": 0.0, "plan": null}
+{"case_id": "test-1-17", "probability": 0.00032094188010389443, "plan": [0, 1, 3, 3, 2, 3]}
+{"case_id": "test-1-18", "probability": 0.007250706615630874, "plan": [0, 3, 3, 0, 1, 2]}
+{"case_id": "test-1-19", "probability": 0.000984496439659409, "plan": [0, 3, 1, 0, 1, 2]}
+{"case_id": "test-1-20", "probability": 0.0, "plan": null}
+{"case_id": "test-1-21", "probability": 0.0005720208747759432, "plan": [3, 3, 0, 1, 2, 3]}
+{"case_id": "test-1-22", "probability": 0.0033311627042761005, "plan": [0, 0, 3, 0, 1, 2]}
+{"case_id": "test-1-23", "probability": 0.0024750079794872166, "plan": [0, 1, 3, 1, 2, 3]}
+{"case_id": "test-1-24", "probability": 0.0, "plan": null}
+{"case_id": "test-1-25", "probability": 8.090411183590994e-05, "plan": [0, 0, 1, 3, 0, 2]}
+{"case_id": "test-1-26", "probability": 0.003952396223885629, "plan": [0, 1, 1, 2, 3, 3]}
+{"case_id": "test-1-27", "probability": 0.0011614864114751486, "plan": [0, 3, 0, 0, 1, 2]}
+{"case_id": "test-1-28", "probability": 0.0, "plan": null}
+{"case_id": "test-1-29", "probability": 0.0002852181501352101, "plan": [0, 0, 3, 1, 1, 2]}
+{"case_id": "test-1-30", "probability": 0.005780030434214706, "plan": [0, 1, 3, 2, 3, 3]}
+{"case_id": "test-1-31", "probability": 0.0009371235676663559, "plan": [3, 0, 1, 3, 2, 3]}
+{"case_id": "test-2-00", "probability": 0.0, "plan": null}
+{"case_id": "test-2-01", "probability": 0.0020154828430590872, "plan": [3, 3, 0, 1, 2, 3]}
+{"case_id": "test-2-02", "probability": 0.008399710433936048, "plan": [0, 3, 1, 1, 3, 2]}
+{"case_id": "test-2-03", "probability": 0.0017272231596105962, "plan": [0, 0, 1, 0, 0, 2]}
+{"case_id": "test-2-04", "probability": 0.0, "plan": null}
+{"case_id": "test-2-05", "probability": 3.2964831435003567e-05, "plan": [0, 1, 3, 0, 0, 2]}
+{"case_id": "test-2-06", "probability": 0.005119607440484367, "plan": [0, 0, 0, 0, 1, 2]}
+{"case_id": "test-2-07", "probability": 0.0016194501216236078, "plan": [0, 1, 1, 1, 2, 3]}
+{"case_id": "test-2-08", "probability": 0.0, "plan": null}
+{"case_id": "test-2-09", "probability": 0.0005641533582393948, "plan": [3, 0, 0, 1, 0, 2]}
+{"case_id": "test-2-10", "probability": 0.014103654873171556, "plan": [3, 0, 1, 3, 0, 2]}
+{"case_id": "test-2-11", "probability": 0.00047006575494255734, "plan": [0, 1, 0, 1, 3, 2]}
+{"case_id": "test-2-12", "probability": 0.0, "plan": null}
+{"case_id": "test-2-13", "probability": 0.00036554576848814605, "plan": [0, 0, 1, 1, 0, 2]}
+{"case_id": "test-2-14", "probability": 0.01616204359230565, "plan": [0, 1, 0, 1, 1, 2]}
+{"case_id": "test-2-15", "probability": 0.001305697877676978, "plan": [3, 0, 3, 1, 3, 2]}
+{"case_id": "test-2-16", "probability": 0.0, "plan": null}
+{"case_id": "test-2-17", "probability": 0.009148072801856599, "plan": [0, 1, 0, 1, 3, 2]}
+{"case_id": "test-2-18", "probability": 0.0016668388195556728, "plan": [3, 0, 1, 1, 2, 3]}
+{"case_id": "test-2-19", "probability": 2.766660775262164e-05, "plan": [3, 0, 3, 1, 2, 3]}
+{"case_id": "test-2-20", "probability": 0.0, "plan": null}
+{"case_id": "test-2-21", "probability": 0.0005214373864452928, "plan": [3, 0, 1, 1, 3, 2]}
+{"case_id": "test-2-22", "probability": 0.004436374315671051, "plan": [0, 3, 1, 0, 1, 2]}
+{"case_id": "test-2-23", "probability": 0.0011467410694913005, "plan": [0, 1, 3, 0, 2, 3]}
+{"case_id": "test-2-24", "probability": 0.0, "plan": null}
+{"case_id": "test-2-25", "probability": 0.001870291687805264, "plan": [0, 1, 3, 3, 1, 2]}
+{"case_id": "test-2-26", "probability": 0.004680512652352022, "plan": [0, 3, 0, 1, 0, 2]}
+{"case_id": "test-2-27", "probability": 0.001553260906284371, "plan": [3, 0, 0, 1, 3, 2]}
+{"case_id": "test-2-28", "probability": 0.0, "plan": null}
+{"case_id": "test-2-29", "probability": 8.43669810842216e-05, "plan": [3, 3, 3, 0, 1, 2]}
+{"case_id": "test-2-30", "probability": 0.0037147125919412653, "plan": [0, 1, 3, 0, 0, 2]}
+{"case_id": "test-2-31", "probability": 0.0024464841214405465, "plan": [3, 0, 3, 1, 1, 2]}
+{"case_id": "test-3-00", "probability": 0.0, "plan": null}
+{"case_id": "test-3-01", "probability": 0.0013379637339289384, "plan": [3, 0, 0, 1, 0, 2]}
+{"case_id": "test-3-02", "probability": 0.002992485815151772, "plan": [0, 0, 3, 1, 3, 2]}
+{"case_id": "test-3-03", "probability": 0.0005966698550356294, "plan": [3, 0, 1, 2, 3, 3]}
+{"case_id": "test-3-04", "probability": 0.0, "plan": null}
+{"case_id": "test-3-05", "probability": 0.0007267010918441901, "plan": [0, 0, 3, 1, 1, 2]}
+{"case_id": "test-3-06", "probability": 0.03233024158705208, "plan": [0, 3, 3, 1, 1, 2]}
+{"case_id": "test-3-07", "probability": 0.0003094279824514388, "plan": [3, 0, 1, 1, 3, 2]}
+{"case_id": "test-3-08", "probability": 0.0, "plan": null}
+{"case_id": "test-3-09", "probability": 0.00019791239305473992, "plan": [3, 0, 3, 3, 1, 2]}
+{"case_id": "test-3-10", "probability": 0.0007769421974044224, "plan": [0, 0, 3, 0, 1, 2]}
+{"case_id": "test-3-11", "probability": 0.0006299961526108701, "plan": [0, 1, 3, 0, 2, 3]}
+{"case_id": "test-3-12", "probability": 0.0, "plan": null}
+{"case_id": "test-3-13", "probability": 8.508642514953169e-06, "plan": [0, 3, 3, 1, 1, 2]}
+{"case_id": "test-3-14", "probability": 0.005679006021892969, "plan": [0, 3, 0, 1, 3, 2]}
+{"case_id": "test-3-15", "probability": 0.0003858848656860896, "plan": [0, 1, 2, 3, 3, 3]}
+{"case_id": "test-3-16", "probability": 0.0, "plan": null}
+{"case_id": "test-3-17", "probability": 0.00047845318429160226, "plan": [0, 1, 3, 1, 2, 3]}
+{"case_id": "test-3-18", "probability": 0.0006384959059995415, "plan": [0, 1, 3, 2, 3, 3]}
+{"case_id": "test-3-19", "probability": 0.0001064718639061719, "plan": [0, 3, 3, 1, 0, 2]}
+{"case_id": "test-3-20", "probability": 0.0, "plan": null}
+{"case_id": "test-3-21", "probability": 0.0005745601246716458, "plan": [3, 0, 1, 3, 1, 2]}
+{"case_id": "test-3-22", "probability": 0.015996430862836867, "plan": [0, 0, 1, 0, 2, 3]}
+{"case_id": "test-3-23", "probability": 0.0005026636951809542, "plan": [0, 1, 3, 3, 1, 2]}
+{"case_id": "test-3-24", "probability": 0.0, "plan": null}
+{"case_id": "test-3-25", "probability": 0.0008180585133798167, "plan": [3, 0, 0, 1, 3, 2]}
+{"case_id": "test-3-26", "probability": 0.003561778678306453, "plan": [0, 3, 1, 1, 3, 2]}
+{"case_id": "test-3-27", "probability": 0.00013784764389473172, "plan": [0, 0, 3, 1, 2, 3]}
+{"case_id": "test-3-28", "probability": 0.0, "plan": null}
+{"case_id": "test-3-29", "probability": 0.0009142329107774868, "plan": [0, 0, 3, 1, 2, 3]}
+{"case_id": "test-3-30", "probability": 0.004177982186297837, "plan": [0, 0, 1, 1, 0, 2]}
+{"case_id": "test-3-31", "probability": 0.000715962440109778, "plan": [3, 0, 1, 3, 3, 2]}
+{"case_id": "test-4-00", "probability": 0.0, "plan": null}
+{"case_id": "test-4-01", "probability": 0.00029886942321326814, "plan": [0, 0, 1, 3, 1, 2]}
+{"case_id": "test-4-02", "probability": 0.00026034157044011423, "plan": [3, 0, 3, 0, 1, 2]}
+{"case_id": "test-4-03", "probability": 0.0006691785428167701, "plan": [0, 0, 3, 3, 1, 2]}
+{"case_id": "test-4-04", "probability": 0.0, "plan": null}
+{"case_id": "test-4-05", "probability": 0.0006930679836421505, "plan": [0, 3, 3, 0, 1, 2]}
+{"case_id": "test-4-06", "probability": 0.0009645037933727614, "plan": [3, 0, 0, 1, 3, 2]}
+{"case_id": "test-4-07", "probability": 0.0035940891793319507, "plan": [0, 0, 3, 1, 0, 2]}
+{"case_id": "test-4-08", "probability": 0.0, "plan": null}
+{"case_id": "test-4-09", "probability": 0.0005093012095605825, "plan": [0, 0, 1, 3, 1, 2]}
+{"case_id": "test-4-10", "probability": 0.0008738591393938641, "plan": [0, 3, 0, 1, 0, 2]}
+{"case_id": "test-4-11", "probability": 0.0001548568224820776, "plan": [0, 0, 0, 1, 3, 2]}
+{"case_id": "test-4-12", "probability": 0.0, "plan": null}
+{"case_id": "test-4-13", "probability": 5.6179270932612336e-05, "plan": [3, 0, 0, 0, 1, 2]}
+{"case_id": "test-4-14", "probability": 0.0007176699844906855, "plan": [0, 0, 1, 0, 2, 3]}
+{"case_id": "test-4-15", "probability": 0.00014638306693902066, "plan": [0, 0, 3, 1, 2, 3]}
+{"case_id": "test-4-16", "probability": 0.0, "plan": null}
+{"case_id": "test-4-17", "probability": 0.0003244612535197263, "plan": [0, 0, 1, 1, 2, 3]}
+{"case_id": "test-4-18", "probability": 0.0024820832606074674, "plan": [0, 0, 1, 2, 3, 3]}
+{"case_id": "test-4-19", "probability": 5.279822874204231e-05, "plan": [3, 0, 0, 1, 2, 3]}
+{"case_id": "test-4-20", "probability": 0.0, "plan": null}
+{"case_id": "test-4-21", "probability": 0.0005810707952738535, "plan": [3, 0, 0, 1, 1, 2]}
+{"case_id": "test-4-22", "probability": 0.007950340035238004, "plan": [0, 3, 3, 0, 1, 2]}
+{"case_id": "test-4-23", "probability": 3.8636357494835995e-05, "plan": [0, 3, 0, 0, 1, 2]}
+{"case_id": "test-4-24", "probability": 0.0, "plan": null}
+{"case_id": "test-4-25", "probability": 0.0006823692185069196, "plan": [0, 0, 1, 0, 1, 2]}
+{"case_id": "test-4-26", "probability": 0.0030105880452308952, "plan": [0, 0, 0, 3, 1, 2]}
+{"case_id": "test-4-27", "probability": 0.00028031578356798903, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "test-4-28", "probability": 0.0, "plan": null}
+{"case_id": "test-4-29", "probability": 0.00011635145497635149, "plan": [0, 0, 0, 1, 0, 2]}
+{"case_id": "test-4-30", "probability": 0.0007129072393170052, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "test-4-31", "probability": 0.0010729689343271754, "plan": [0, 3, 0, 3, 1, 2]}
+{"case_id": "test-5-00", "probability": 0.0, "plan": null}
+{"case_id": "test-5-01", "probability": 7.554770240664259e-05, "plan": [0, 3, 0, 0, 1, 2]}
+{"case_id": "test-5-02", "probability": 0.012541771379536576, "plan": [0, 0, 1, 1, 0, 2]}
+{"case_id": "test-5-03", "probability": 5.906250252117094e-05, "plan": [3, 0, 0, 1, 0, 2]}
+{"case_id": "test-5-04", "probability": 0.0, "plan": null}
+{"case_id": "test-5-05", "probability": 8.862383544830027e-05, "plan": [0, 3, 0, 1, 1, 2]}
+{"case_id": "test-5-06", "probability": 0.0004120592311785951, "plan": [0, 0, 0, 3, 1, 2]}
+{"case_id": "test-5-07", "probability": 0.0004117554383815493, "plan": [0, 3, 0, 3, 1, 2]}
+{"case_id": "test-5-08", "probability": 0.0, "plan": null}
+{"case_id": "test-5-09", "probability": 0.0001535587348245281, "plan": [0, 0, 1, 0, 1, 2]}
+{"case_id": "test-5-10", "probability": 0.0016269242707839609, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "test-5-11", "probability": 0.004635806447608169, "plan": [0, 0, 1, 0, 1, 2]}
+{"case_id": "test-5-12", "probability": 0.0, "plan": null}
+{"case_id": "test-5-13", "probability": 0.00034291861777062534, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "test-5-14", "probability": 0.004101155441984379, "plan": [0, 3, 0, 1, 0, 2]}
+{"case_id": "test-5-15", "probability": 0.0003358545693368129, "plan": [3, 0, 0, 3, 1, 2]}
+{"case_id": "test-5-16", "probability": 0.0, "plan": null}
+{"case_id": "test-5-17", "probability": 0.000781107793565847, "plan": [3, 0, 0, 0, 1, 2]}
+{"case_id": "test-5-18", "probability": 0.008566407061845886, "plan": [3, 0, 0, 0, 1, 2]}
+{"case_id": "test-5-19", "probability": 8.678628283457289e-05, "plan": [0, 0, 3, 1, 0, 2]}
+{"case_id": "test-5-20", "probability": 0.0, "plan": null}
+{"case_id": "test-5-21", "probability": 6.686412334526235e-05, "plan": [0, 3, 0, 0, 1, 2]}
+{"case_id": "test-5-22", "probability": 0.0015614398052543367, "plan": [0, 0, 3, 1, 1, 2]}
+{"case_id": "test-5-23", "probability": 0.00018421922924706158, "plan": [3, 0, 0, 1, 0, 2]}
+{"case_id": "test-5-24", "probability": 0.0, "plan": null}
+{"case_id": "test-5-25", "probability": 4.2823082203334586e-05, "plan": [0, 0, 1, 3, 3, 2]}
+{"case_id": "test-5-26", "probability": 0.0003353175521258518, "plan": [0, 3, 0, 1, 3, 2]}
+{"case_id": "test-5-27", "probability": 3.407625362826697e-05, "plan": [3, 3, 0, 0, 1, 2]}
+{"case_id": "test-5-28", "probability": 0.0, "plan": null}
+{"case_id": "test-5-29", "probability": 4.4772799341067564e-05, "plan": [0, 0, 1, 1, 0, 2]}
+{"case_id": "test-5-30", "probability": 0.03400877750026535, "plan": [0, 0, 1, 0, 2, 3]}
+{"case_id": "test-5-31", "probability": 8.1020747675119e-05, "plan": [0, 0, 3, 3, 1, 2]}
+{"case_id": "test-6-00", "probability": 0.0, "plan": null}
+{"case_id": "test-6-01", "probability": 5.055268307687748e-05, "plan": [3, 0, 0, 0, 1, 2]}
+{"case_id": "test-6-02", "probability": 0.00060616234902573, "plan": [3, 0, 0, 0, 1, 2]}
+{"case_id": "test-6-03", "probability": 9.224642258794146e-05, "plan": [3, 0, 0, 0, 1, 2]}
+{"case_id": "test-6-04", "probability": 0.0, "plan": null}
+{"case_id": "test-6-05", "probability": 0.0009812086870783256, "plan": [3, 0, 0, 0, 1, 2]}
+{"case_id": "test-6-06", "probability": 0.0009749577111351524, "plan": [3, 0, 0, 0, 1, 2]}
+{"case_id": "test-6-07", "probability": 0.00024946926349185685, "plan": [0, 3, 0, 1, 2, 3]}
+{"case_id": "test-6-08", "probability": 0.0, "plan": null}
+{"case_id": "test-6-09", "probability": 0.00018954929290977284, "plan": [3, 0, 0, 1, 0, 2]}
+{"case_id": "test-6-10", "probability": 0.0006589994592915523, "plan": [0, 0, 1, 2, 3, 3]}
+{"case_id": "test-6-11", "probability": 0.0007743399624203579, "plan": [0, 0, 3, 1, 0, 2]}
+{"case_id": "test-6-12", "probability": 0.0, "plan": null}
+{"case_id": "test-6-13", "probability": 0.0003311395241225451, "plan": [0, 3, 0, 1, 0, 2]}
+{"case_id": "test-6-14", "probability": 0.0005913912480391306, "plan": [3, 0, 0, 1, 2, 3]}
+{"case_id": "test-6-15", "probability": 0.0002197569606574055, "plan": [0, 0, 3, 1, 1, 2]}
+{"case_id": "test-6-16", "probability": 0.0, "plan": null}
+{"case_id": "test-6-17", "probability": 5.51163005518231e-05, "plan": [0, 0, 3, 1, 1, 2]}
+{"case_id": "test-6-18", "probability": 0.0008302105023333018, "plan": [0, 3, 0, 0, 1, 2]}
+{"case_id": "test-6-19", "probability": 0.0008546207289792294, "plan": [0, 0, 3, 1, 3, 2]}
+{"case_id": "test-6-20", "probability": 0.0, "plan": null}
+{"case_id": "test-6-21", "probability": 0.001405456329856331, "plan": [0, 0, 0, 1, 2, 3]}
+{"case_id": "test-6-22", "probability": 0.0009456349957764783, "plan": [0, 3, 0, 0, 1, 2]}
+{"case_id": "test-6-23", "probability": 0.0038682162898734745, "plan": [0, 0, 1, 2, 3, 3]}
+{"case_id": "test-6-24", "probability": 0.0, "plan": null}
+{"case_id": "test-6-25", "probability": 0.0007295299662671495, "plan": [0, 3, 0, 1, 3, 2]}
+{"case_id": "test-6-26", "probability": 0.0009819437851267992, "plan": [0, 3, 0, 1, 3, 2]}
+{"case_id": "test-6-27", "probability": 0.00010841471996023673, "plan": [0, 0, 1, 0, 2, 3]}
+{"case_id": "test-6-28", "probability": 0.0, "plan": null}
+{"case_id": "test-6-29", "probability": 0.00023506267059368805, "plan": [0, 3, 3, 0, 1, 2]}
+{"case_id": "test-6-30", "probability": 0.0015281409662043204, "plan": [0, 3, 0, 3, 1, 2]}
+{"case_id": "test-6-31", "probability": 0.0006401231123650546, "plan": [3, 0, 0, 0, 1, 2]}
+{"case_id": "test-7-00", "probability": 0.0, "plan": null}
+{"case_id": "test-7-01", "probability": 0.0010025039985012832, "plan": [0, 3, 0, 1, 1, 2]}
+{"case_id": "test-7-02", "probability": 0.0035739057989055607, "plan": [0, 3, 0, 1, 2, 3]}
+{"case_id": "test-7-03", "probability": 0.00018796191366013211, "plan": [0, 3, 0, 3, 1, 2]}
+{"case_id": "test-7-04", "probability": 0.0, "plan": null}
+{"case_id": "test-7-05", "probability": 0.00021412079991093904, "plan": [0, 0, 1, 2, 3, 3]}
+{"case_id": "test-7-06", "probability": 0.006734120425310564, "plan": [3, 0, 0, 1, 0, 2]}
+{"case_id": "test-7-07", "probability": 0.0014377212531613845, "plan": [0, 3, 3, 0, 1, 2]}
+{"case_id": "test-7-08", "probability": 0.0, "plan": null}
+{"case_id": "test-7-09", "probability": 0.00021927083292863913, "plan": [3, 0, 0, 1, 1, 2]}
+{"case_id": "test-7-10", "probability": 0.00027448441721060913, "plan": [3, 0, 0, 1, 2, 3]}
+{"case_id": "test-7-11", "probability": 0.00021541043272638134, "plan": [0, 0, 0, 1, 3, 2]}
+{"case_id": "test-7-12", "probability": 0.0, "plan": null}
+{"case_id": "test-7-13", "probability": 0.0001422745551934035, "plan": [0, 0, 3, 1, 0, 2]}
+{"case_id": "test-7-14", "probability": 0.002096098496366051, "plan": [3, 0, 3, 0, 1, 2]}
+{"case_id": "test-7-15", "probability": 0.0007775558515993813, "plan": [3, 0, 3, 0, 1, 2]}
+{"case_id": "test-7-16", "probability": 0.0, "plan": null}
+{"case_id": "test-7-17", "probability": 0.0007904657663356803, "plan": [0, 0, 0, 3, 1, 2]}
+{"case_id": "test-7-18", "probability": 0.0028463858107978042, "plan": [0, 0, 1, 3, 0, 2]}
+{"case_id": "test-7-19", "probability": 0.0004397857703115238, "plan": [3, 0, 0, 0, 1, 2]}
+{"case_id": "test-7-20", "probability": 0.0, "plan": null}
+{"case_id": "test-7-21", "probability": 0.0003648902978322971, "plan": [3, 0, 0, 0, 1, 2]}
+{"case_id": "test-7-22", "probability": 0.0006313247439704963, "plan": [0, 0, 0, 1, 2, 3]}
+{"case_id": "test-7-23", "probability": 5.9662450851052285e-05, "plan": [0, 3, 0, 0, 1, 2]}
+{"case_id": "test-7-24", "probability": 0.0, "plan": null}
+{"case_id": "test-7-25", "probability": 0.00012591758478499841, "plan": [3, 0, 0, 3, 1, 2]}
+{"case_id": "test-7-26", "probability": 0.0003062189146867989, "plan": [0, 0, 3, 1, 2, 3]}
+{"case_id": "test-7-27", "probability": 0.011787208149481726, "plan": [0, 0, 0, 1, 1, 2]}
+{"case_id": "test-7-28", "probability": 0.0, "plan": null}
+{"case_id": "test-7-29", "probability": 6.664492371456412e-05, "plan": [3, 0, 0, 3, 1, 2]}
+{"case_id": "test-7-30", "probability": 0.0017797746947031698, "plan": [0, 0, 3, 1, 3, 2]}
+{"case_id": "test-7-31", "probability": 6.726118527991345e-05, "plan": [0, 3, 0, 0, 1, 2]}
