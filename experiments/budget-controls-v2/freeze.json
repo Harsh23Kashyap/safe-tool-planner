@@ -1,0 +1,14 @@
+{
+  "timing": "after original result inspection, before new cohort scoring",
+  "files": {
+    "PROTOCOL.md": "07f5c4ace81e4a49801ec336f4331f4c91a9792ee818a6f71a7a22db7239e41c",
+    "study.py": "9963327fa92a570409853207184012554e2af11ae34d9a9d579c07d5745d6a80",
+    "inputs/freeze.json": "7982c3cf38d70a785920dedb0dd2b44bbd9f672cd56b5b8ddb8c487bfc6f6102",
+    "results/priors.json": "71efcb3f3fc744575fbcbe612b1785f1cd4f6428d9da5e7afa752c9e254221e9",
+    "experiments/budget-controls-v2/PROTOCOL.md": "cd643a3e50d83e21dd7d0c4a6c82627c90cf59e771b37fec178beb29ac3a9179",
+    "experiments/budget-controls-v2/collect.py": "77c5ed411e2935b8f4fa8840641ee848c0d62d102214f8d71f9463c85556e62a",
+    "experiments/budget-controls-v2/cohort.json": "ef819dc925c8bbd1ea4d8aea7badf25f5be35022ffb3083a15c074ed71957f8e"
+  },
+  "new_case_ids": 256,
+  "expected_records": 2304
+}

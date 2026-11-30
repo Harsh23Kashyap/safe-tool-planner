@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "cases": 256,
+  "method_records": 1536,
+  "evaluations_checked": 15360,
+  "frozen_inputs_unchanged": true,
+  "independent_oracles_and_certificates": true,
+  "scope": "Exact workflow probabilities, feasibility, optima, trace evaluations and frontier certificates; does not independently reimplement acquisition or fit training priors."
+}

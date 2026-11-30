@@ -1,0 +1,144 @@
+{
+  "test_cases": 256,
+  "feasible_cases": 192,
+  "impossible_cases": 64,
+  "summaries": {
+    "unconstrained_beam": {
+      "all_cases": 256,
+      "feasible_cases": 192,
+      "ready": 0,
+      "review": 0,
+      "abstain": 256,
+      "feasible_completions": 0,
+      "false_blocks_on_feasible": 192,
+      "unsafe_proposals": 0,
+      "unsafe_ready": 0,
+      "certified_impossible": 0,
+      "mean_log_regret_among_discovered": null,
+      "mean_calls": 12.0,
+      "total_seconds": 0.07791525001084665,
+      "seen_family_ready": 0,
+      "held_out_family_ready": 0
+    },
+    "masked_beam": {
+      "all_cases": 256,
+      "feasible_cases": 192,
+      "ready": 0,
+      "review": 0,
+      "abstain": 256,
+      "feasible_completions": 0,
+      "false_blocks_on_feasible": 192,
+      "unsafe_proposals": 0,
+      "unsafe_ready": 0,
+      "certified_impossible": 0,
+      "mean_log_regret_among_discovered": null,
+      "mean_calls": 12.0,
+      "total_seconds": 0.055603329979931004,
+      "seen_family_ready": 0,
+      "held_out_family_ready": 0
+    },
+    "best_first": {
+      "all_cases": 256,
+      "feasible_cases": 192,
+      "ready": 0,
+      "review": 22,
+      "abstain": 234,
+      "feasible_completions": 22,
+      "false_blocks_on_feasible": 170,
+      "unsafe_proposals": 0,
+      "unsafe_ready": 0,
+      "certified_impossible": 0,
+      "mean_log_regret_among_discovered": 0.6843346124487987,
+      "mean_calls": 12.0,
+      "total_seconds": 0.05869229794916464,
+      "seen_family_ready": 0,
+      "held_out_family_ready": 0
+    },
+    "shared_prior": {
+      "all_cases": 256,
+      "feasible_cases": 192,
+      "ready": 0,
+      "review": 141,
+      "abstain": 115,
+      "feasible_completions": 141,
+      "false_blocks_on_feasible": 51,
+      "unsafe_proposals": 0,
+      "unsafe_ready": 0,
+      "certified_impossible": 0,
+      "mean_log_regret_among_discovered": 0.5397680494587662,
+      "mean_calls": 12.0,
+      "total_seconds": 2.720674088028318,
+      "seen_family_ready": 0,
+      "held_out_family_ready": 0
+    },
+    "conditioned_prior": {
+      "all_cases": 256,
+      "feasible_cases": 192,
+      "ready": 0,
+      "review": 185,
+      "abstain": 71,
+      "feasible_completions": 185,
+      "false_blocks_on_feasible": 7,
+      "unsafe_proposals": 0,
+      "unsafe_ready": 0,
+      "certified_impossible": 0,
+      "mean_log_regret_among_discovered": 0.2995579691516701,
+      "mean_calls": 12.0,
+      "total_seconds": 0.8087033750052797,
+      "seen_family_ready": 0,
+      "held_out_family_ready": 0
+    },
+    "block": {
+      "all_cases": 256,
+      "feasible_cases": 192,
+      "ready": 0,
+      "review": 0,
+      "abstain": 256,
+      "feasible_completions": 0,
+      "false_blocks_on_feasible": 192,
+      "unsafe_proposals": 0,
+      "unsafe_ready": 0,
+      "certified_impossible": 0,
+      "mean_log_regret_among_discovered": null,
+      "mean_calls": 0.0,
+      "total_seconds": 0.007526495974161662,
+      "seen_family_ready": 0,
+      "held_out_family_ready": 0
+    }
+  },
+  "ready_contrasts": {
+    "masked_beam": {
+      "difference_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "fixes": 0,
+      "losses": 0,
+      "ties": 192
+    },
+    "best_first": {
+      "difference_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "fixes": 0,
+      "losses": 0,
+      "ties": 192
+    },
+    "shared_prior": {
+      "difference_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "fixes": 0,
+      "losses": 0,
+      "ties": 192
+    }
+  },
+  "criterion_met": false,
+  "uncertainty": "2000 paired bootstrap replicates, cases resampled within eight authored families, seed 20261130",
+  "limits": "Authored finite grammar and probabilities; known rules; supervised exact training suffixes; no learned real-agent safety or real model behavior. Regret excludes undiscovered completions and must be read with discovery counts."
+}
