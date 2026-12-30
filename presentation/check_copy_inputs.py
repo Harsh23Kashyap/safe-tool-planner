@@ -9,8 +9,12 @@ def main():
  present=subprocess.run(['git','cat-file','-e',baseline+'^{commit}'],cwd=ROOT,capture_output=True)
  if present.returncode:subprocess.run(['git','fetch','--depth=1','origin',baseline],cwd=ROOT,check=True)
  changed=set(git('diff','--name-only',baseline,'HEAD').decode().splitlines())
- allowed=set(record['files'])|{'presentation/copy_edit.py','presentation/check_copy_inputs.py','presentation/source-copy-edits.json',record['workflow']}
+ runtime=record.get('runtime_files',{})
+ allowed=set(record['files'])|set(runtime)|{'presentation/copy_edit.py','presentation/check_copy_inputs.py','presentation/source-copy-edits.json',record['workflow']}
  assert changed<=allowed, 'Unreviewed changes: '+repr(changed-allowed)
+ for name,checks in runtime.items():
+  before=git('show',baseline+':'+name);after=(ROOT/name).read_bytes()
+  assert digest(before)==checks['before'] and digest(after)==checks['after'],name
  for name,checks in record['files'].items():
   assert name.endswith(('.md','.html')),name
   before=git('show',baseline+':'+name);after=(ROOT/name).read_bytes()
@@ -19,5 +23,5 @@ def main():
  # The existing study validators expect original prose as well as original data.
  # Restore only reviewed presentation inputs in this disposable build checkout.
  for name in record['files']:(ROOT/name).write_bytes(git('show',baseline+':'+name))
- print(json.dumps({'baseline':baseline,'reviewed_copy_sources':len(record['files']),'other_original_files_changed':0,'frozen_checks_use_original_sources':True}))
+ print(json.dumps({'baseline':baseline,'reviewed_copy_sources':len(record['files']),'reviewed_runtime_sources':len(runtime),'other_original_files_changed':0,'frozen_checks_use_original_sources':True}))
 if __name__=='__main__':main()

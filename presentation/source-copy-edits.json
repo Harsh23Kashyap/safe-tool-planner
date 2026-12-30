@@ -1,5 +1,15 @@
 {
   "baseline": "7fb853c15bd94d2734d9eeea077eb14692f989f2",
   "workflow": ".github/workflows/pages.yml",
-  "files": {}
+  "files": {},
+  "runtime_files": {
+    "website/editor.html": {
+      "before": "ac831be4140ce1c7b0216e0753aae772e66d2bf99425586a54fd5e1ad2051c47",
+      "after": "ee6f3897a3b3e73e4c701eb2c85c3d4663c782833d9b2c382abfa3479a750f4e"
+    },
+    "website/style.css": {
+      "before": "006764cbe46742fccbfb06cc2700a97618c85e9e5a7877ceb1800a8cef5c9d45",
+      "after": "2f19ae81253bee2de39f7ed5ef57a39026cfc14866c3554f8cabfb87639a5350"
+    }
+  }
 }
