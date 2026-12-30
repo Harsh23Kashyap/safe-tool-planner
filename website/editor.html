@@ -1484,10 +1484,6 @@
   role="region"
   aria-label="Page tools"
   style="
-    position: fixed;
-    bottom: 16px;
-    right: 16px;
-    z-index: 9999;
     display: flex;
     align-items: center;
     gap: 2px;
@@ -1498,13 +1494,6 @@
     border-radius: 100px;
     font-family: &quot;DM Sans&quot;, sans-serif;
     user-select: none;
-    cursor: grab;
-    touch-action: none;
-    transition:
-      bottom 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94),
-      top 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94),
-      left 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94),
-      right 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   "
 >
   <button
@@ -1627,25 +1616,7 @@
       margin: 0 2px;
     "
   ></div>
-  <div
-    style="
-      padding: 0 4px;
-      cursor: grab;
-      opacity: 0.3;
-      display: flex;
-      align-items: center;
-    "
-    title="Drag to reposition"
-  >
-    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
-      <circle cx="6" cy="6" r="2" />
-      <circle cx="14" cy="6" r="2" />
-      <circle cx="6" cy="14" r="2" />
-      <circle cx="14" cy="14" r="2" />
-      <circle cx="6" cy="22" r="2" />
-      <circle cx="14" cy="22" r="2" />
-    </svg>
-  </div>
+
 </div>
 
 <script>
@@ -1678,90 +1649,6 @@
     document.dispatchEvent(new Event("ui-font-scale"));
   }
 
-  (function () {
-    const el = document.getElementById("ui-toolbar");
-    let dragging = false,
-      startX,
-      startY,
-      elX,
-      elY;
-    const M = 16;
-    let saved;
-    try {
-      saved = JSON.parse(uiReadPreference("ui-toolbar-pos") || "null");
-    } catch {
-      saved = null;
-    }
-    if (
-      saved &&
-      typeof saved === "object" &&
-      !Array.isArray(saved) &&
-      ["top", "bottom", "left", "right"].every(
-        (key) =>
-          saved[key] == null ||
-          (Number.isFinite(saved[key]) && saved[key] >= 0),
-      )
-    )
-      applyPos(saved);
-    function applyPos(p) {
-      el.style.transition = "none";
-      el.style.top = p.top != null ? p.top + "px" : "auto";
-      el.style.bottom = p.bottom != null ? p.bottom + "px" : "auto";
-      el.style.left = p.left != null ? p.left + "px" : "auto";
-      el.style.right = p.right != null ? p.right + "px" : "auto";
-      void el.offsetHeight;
-      el.style.transition = "";
-    }
-    function snapToCorner() {
-      const r = el.getBoundingClientRect();
-      const cx = r.left + r.width / 2,
-        cy = r.top + r.height / 2;
-      const pos = {};
-      if (cy < innerHeight / 2) {
-        pos.top = M;
-        pos.bottom = null;
-      } else {
-        pos.bottom = M;
-        pos.top = null;
-      }
-      if (cx < innerWidth / 2) {
-        pos.left = M;
-        pos.right = null;
-      } else {
-        pos.right = M;
-        pos.left = null;
-      }
-      el.style.transition =
-        "top 0.3s cubic-bezier(0.25,0.46,0.45,0.94), right 0.3s cubic-bezier(0.25,0.46,0.45,0.94), bottom 0.3s cubic-bezier(0.25,0.46,0.45,0.94), left 0.3s cubic-bezier(0.25,0.46,0.45,0.94)";
-      applyPos(pos);
-      uiWritePreference("ui-toolbar-pos", JSON.stringify(pos));
-    }
-    el.addEventListener("pointerdown", function (e) {
-      if (e.target.closest("button")) return;
-      dragging = true;
-      el.style.cursor = "grabbing";
-      el.style.transition = "none";
-      const r = el.getBoundingClientRect();
-      startX = e.clientX;
-      startY = e.clientY;
-      elX = r.left;
-      elY = r.top;
-      el.setPointerCapture(e.pointerId);
-    });
-    window.addEventListener("pointermove", function (e) {
-      if (!dragging) return;
-      el.style.top = elY + e.clientY - startY + "px";
-      el.style.bottom = "auto";
-      el.style.left = elX + e.clientX - startX + "px";
-      el.style.right = "auto";
-    });
-    window.addEventListener("pointerup", function () {
-      if (!dragging) return;
-      dragging = false;
-      el.style.cursor = "grab";
-      snapToCorner();
-    });
-  })();
 
   let isEditing = false,
     editSnapshot = "",

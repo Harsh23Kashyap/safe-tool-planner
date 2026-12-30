@@ -863,6 +863,10 @@ html[data-motion="off"] * {
 }
 
 #ui-toolbar {
+  position: static;
+  inset: auto;
+  margin: 18px auto 0;
+  width: max-content;
   background: var(--paper) !important;
   color: var(--ink);
   border: 1px solid var(--line);
