@@ -2,6 +2,8 @@
 
 A finite planning study and interactive workflow bench inspired by [Uncertainty-Guided Likelihood Tree Search](https://arxiv.org/abs/2407.03951). Inspect a saved six-step plan, compare search methods, edit a personal sequence and export a packet checked against the same frozen policy.
 
+**Live site:** [harsh23kashyap.github.io/safe-tool-planner](https://harsh23kashyap.github.io/safe-tool-planner/)
+
 The workflow and categorical probabilities are authored. This is a diagnostic of computational search with known constraints. It does not establish real-model improvement, learned unknown policies or deployed agent safety.
 
 ## Findings
