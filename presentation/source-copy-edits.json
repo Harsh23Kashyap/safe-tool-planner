@@ -3,6 +3,10 @@
   "workflow": ".github/workflows/pages.yml",
   "files": {},
   "runtime_files": {
+    "website/index.html": {
+      "before": "ad860dee2419fde8ead0e2671d37519e389ec4600bb79814e6c658978fe589cd",
+      "after": "c6bc4a508b22c31754adfa3946dc0f8f229594d9cd5c5586ba6b807086011caf"
+    },
     "website/editor.html": {
       "before": "ac831be4140ce1c7b0216e0753aae772e66d2bf99425586a54fd5e1ad2051c47",
       "after": "ee6f3897a3b3e73e4c701eb2c85c3d4663c782833d9b2c382abfa3479a750f4e"
