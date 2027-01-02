@@ -58,6 +58,47 @@ class CopyEditor(HTMLParser):
         for start,end,text in reversed(self.edits): result=result[:start]+text+result[end:]
         return result
 
+def adapt_hero_figure(page):
+    """Use a readable policy sequence when the full diagram is narrow."""
+    marker = '<figure class="hero-figure">'
+    if marker not in page:
+        return page
+    assert page.count(marker) == 1
+    figure_start = page.index(marker)
+    svg_end = page.index("</svg>", figure_start) + len("</svg>")
+    compact = """
+          <ol class="hero-gates">
+            <li><strong>Inspect</strong><span>Check the input.</span></li>
+            <li><strong>Transform</strong><span>Use the current version.</span></li>
+            <li><strong>Export</strong><span>Confirm permission first.</span></li>
+          </ol>
+          <p class="hero-gates-note">The workflow can wait. Each gate still applies.</p>
+"""
+    styles = """
+<style>
+.hero-gates, .hero-gates-note { display: none; }
+@media (max-width: 650px) {
+  .hero-figure svg { display: none; }
+  .hero-gates {
+    display: grid;
+    gap: 0.75rem;
+    list-style: none;
+    margin: 0;
+    padding: 1rem;
+  }
+  .hero-gates li {
+    display: grid;
+    gap: 0.125rem;
+    border-inline-start: 2px solid var(--accent);
+    padding-inline-start: 0.75rem;
+  }
+  .hero-gates-note { display: block; padding-inline: 1rem; }
+}
+</style>
+"""
+    page = page[:svg_end] + compact + page[svg_end:]
+    return page.replace("</head>", styles + "</head>", 1)
+
 def digest(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 
 def main():
@@ -65,7 +106,7 @@ def main():
     assert (root/'index.html').is_file()
     changes=[]
     for path in sorted(root.rglob('*.html')):
-        old=path.read_text();new=CopyEditor(old).edited()
+        old=path.read_text();new=adapt_hero_figure(CopyEditor(old).edited())
         if new!=old:
             changes.append({'path':str(path.relative_to(root)),'before':digest(path),'after':hashlib.sha256(new.encode()).hexdigest()})
             path.write_text(new)
@@ -79,5 +120,5 @@ def main():
         if any(k.endswith('.html') for k in files):
             for name in files: files[name]=digest(path.parent/name)
             path.write_text(json.dumps(data,indent=2)+'\n')
-    print(json.dumps({'html_changes':changes,'scope':'Reviewed text edits only; scripts, data, figures, controls and research numbers preserved.'}))
+    print(json.dumps({'html_changes':changes,'scope':'Reviewed interface copy and responsive diagram treatment; scripts, data and research results preserved.'}))
 if __name__=='__main__': main()
